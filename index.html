@@ -1,0 +1,426 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AYITI CONNECT</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f6fa;
+      color: #172b4d;
+    }
+    header {
+      background: #073b70;
+      color: white;
+      padding: 25px 18px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 27px; }
+    header p { margin-bottom: 0; }
+    main { padding: 20px; max-width: 650px; margin: auto; }
+    .intro, .service, .formulaire {
+      background: white;
+      padding: 18px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px #00000012;
+    }
+    h2 { color: #073b70; }
+    .services {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .service { text-align: center; font-weight: bold; }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 12px;
+      margin: 7px 0;
+      border-radius: 7px;
+      border: 1px solid #ccd5df;
+      font-size: 15px;
+    }
+    button {
+      background: #073b70;
+      color: white;
+      border: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #65758b;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AYITI CONNECT</h1>
+  <p>Services • Confiance • Proximité</p>
+</header>
+
+<main>
+  <section class="intro" id="accueil">
+    <h2>Bienvenue sur AYITI CONNECT</h2>
+    <p>Votre réseau de services de proximité à Delmas et progressivement partout en Haïti.</p>
+  </>
+
+
+    
+< class="formulaire">
+  <h2>Connexion à AYITI CONNECT</h2>
+
+  <form id="connexion">
+    <input
+      type="tel"
+      placeholder="Numéro de téléphone"
+      required
+    >
+
+    <input
+      type="password"
+      placeholder="Mot de passe"
+      required
+    >
+
+    <button type="submit">Se connecter</button>
+  </form>
+
+  <p id="resultat-connexion"></p>
+
+  <p>Pas encore de compte ?</p>
+
+<section class="formulaire">
+  <h2>Créer un compte</h2>
+
+  <form id="inscription">
+    <input type="text"
+      placeholder="Nom complet" required>
+
+    <input type="tel"
+      placeholder="Numéro de téléphone" required>
+
+    <input type="email"
+      placeholder="Adresse e-mail (facultative)">
+
+    <input type="password"
+      placeholder="Créer un mot de passe"
+      minlength="8" required>
+
+    <label for="typeCompte">Type de compte :</label>
+
+    <select id="typeCompte" required>
+      <option value="">Choisir un profil</option>
+      <option value="client">Client</option>
+      <option value="prestataire">Prestataire</option>
+    </select>
+
+    <button type="submit">Créer mon compte</button>
+  </form>
+
+  <p id="resultat-inscription"></p>
+</section>
+
+    
+<section class="formulaire" id="espace-prestataire">
+  <h2>Espace Prestataire</h2>
+  <p>Présentez vos compétences et proposez vos services.</p>
+
+  <form id="profil-prestataire">
+    <input type="text" placeholder="Nom professionnel" required>
+
+    <input type="tel" placeholder="Téléphone professionnel" required>
+
+    <input type="text" placeholder="Commune ou quartier" required>
+
+    <select required>
+      <option value="">Votre domaine d'activité</option>
+      <option>Réparation et maintenance</option>
+      <option>Éducation et formation</option>
+      <option>Informatique</option>
+      <option>Services à domicile</option>
+      <option>Transport et logistique</option>
+      <option>Autres services</option>
+    </select>
+
+    <textarea placeholder="Décrivez vos compétences et vos services" required></textarea>
+
+    <button type="submit">Enregistrer mon profil</button>
+  </form>
+
+  <p id="message-prestataire"></p>
+</section>
+
+
+    
+<section class="formulaire" id="tableau-client">
+  <h2>Tableau de bord Client</h2>
+  <p>Bienvenue dans votre espace personnel.</p>
+
+  <div class="services">
+    <div class="service">
+      <h3>🔎</h3>
+      <p>Rechercher un service</p>
+    </div>
+
+    <div class="service">
+      <h3>📝</h3>
+      <p>Mes demandes</p>
+    </div>
+
+    <div class="service">
+      <h3>📍</h3>
+      <p>Suivi des demandes</p>
+    </div>
+
+    <div class="service">
+      <h3>👤</h3>
+      <p>Mon profil</p>
+    </div>
+  </div>
+
+  <button onclick="alert('La recherche sera bientôt activée.')">
+    Explorer les services
+  </button>
+
+  <button onclick="alert('Aucune demande enregistrée pour le moment.')">
+    Consulter mes demandes
+  </button>
+</section>
+
+    
+<section class="formulaire" id="administration">
+  <h2>Administration AYITI CONNECT</h2>
+  <p>Espace de gestion de la plateforme.</p>
+
+  <div class="services">
+    <div class="service">
+      <h3>👥</h3>
+      <p>Gestion des clients</p>
+    </div>
+
+    <div class="service">
+      <h3>🧑‍🔧</h3>
+      <p>Prestataires</p>
+    </div>
+
+    <div class="service">
+      <h3>📋</h3>
+      <p>Demandes de services</p>
+    </div>
+
+    <div class="service">
+      <h3>📊</h3>
+      <p>Statistiques</p>
+    </div>
+
+    <div class="service">
+      <h3>⚠️</h3>
+      <p>Réclamations</p>
+    </div>
+
+    <div class="service">
+      <h3>⚙️</h3>
+      <p>Paramètres</p>
+    </div>
+  </div>
+</section>
+
+  <h2>Nos services</h2>
+
+
+  <p>Bienvenue sur AYITI CONNECT. Que souhaitez-vous faire ?</p>
+  <button onclick="alert('Espace client bientôt disponible')">
+    Espace Client
+  </button>
+  <button onclick="alert('Espace prestataire bientôt disponible')">
+    Espace Prestataire
+  </button>
+</>
+
+  <section class="services" id="services">
+    <div class="service">🔧 Réparation</div>
+    <div class="service">📚 Éducation</div>
+    <div class="service">🏠 Services à domicile</div>
+    <div class="service">💻 Informatique</div>
+    <div class="service">🚚 Transport</div>
+    <div class="service">📋 Assistance</div>
+  </>
+
+  
+<section class="formulaire" id="demande">
+  <h2>Demander un service</h2>
+  <p>Expliquez-nous ce dont vous avez besoin.</p>
+
+  <form id="demande-service">
+
+    <input type="text"
+      placeholder="Votre nom complet" required>
+
+    <input type="tel"
+      placeholder="Votre numéro de téléphone" required>
+
+    <select id="categorie-service" required>
+      <option value="">Choisir une catégorie</option>
+      <option>Réparation et maintenance</option>
+      <option>Éducation et formation</option>
+      <option>Informatique</option>
+      <option>Services à domicile</option>
+      <option>Transport et logistique</option>
+      <option>Assistance administrative</option>
+      <option>Autres services</option>
+    </select>
+
+    <input type="text"
+      placeholder="Commune" required>
+
+    <input type="text"
+      placeholder="Quartier" required>
+
+    <textarea
+      placeholder="Décrivez précisément votre besoin"
+      required></textarea>
+
+    <button type="submit">
+      Soumettre ma demande
+    </button>
+
+  </form>
+
+  <p id="confirmation-demande"></p>
+</section>
+
+    <h2>Faire une demande</h2>
+    <form id="demande">
+      <input type="text" placeholder="Votre nom" required>
+      <input type="tel" placeholder="Votre téléphone" required>
+      <select required>
+        <option value="">Choisir un service</option>
+        <option>Réparation</option>
+        <option>Éducation</option>
+        <option>Services à domicile</option>
+        <option>Informatique</option>
+        <option>Transport</option>
+        <option>Assistance</option>
+      </select>
+      <textarea placeholder="Décrivez votre besoin" required></textarea>
+      <button type="submit">Envoyer la demande</button>
+    </form>
+    <p id="message"></p>
+  </>
+</main>
+
+    
+<section class="formulaire">
+  <h2>Contactez-nous sur WhatsApp</h2>
+  <p>Besoin d'aide ? Notre équipe est disponible pour vous orienter.</p>
+
+  <a href="https://wa.me/50955347134"
+     target="_blank"
+     rel="noopener">
+    <button type="button">
+      Contacter AYITI CONNECT
+    </button>
+  </a>
+</section>
+
+<footer id="contact">
+  AYITI CONNECT © 2026 — Haïti
+</>
+
+  
+document.getElementById("profil-prestataire").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  document.getElementById("message-prestataire").textContent =
+    "Profil soumis avec succès ! La validation par AYITI CONNECT sera bientôt disponible.";
+
+  this.reset();
+});
+
+<script>
+  
+document.getElementById("inscription").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const profil = document.getElementById("typeCompte").value;
+
+  document.getElementById("resultat-inscription").textContent =
+    "Inscription de démonstration réussie ! Profil sélectionné : " + profil;
+    
+  this.reset();
+});
+
+  document.getElementById("demande").addEventListener("submit", function(e) {
+    e.preventDefault();
+    document.getElementById("message").textContent =
+      "Merci ! Cette démonstration ne transmet pas encore votre demande.";
+    this.reset();
+  });
+
+  
+document.getElementById("connexion").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  document.getElementById("resultat-connexion").textContent =
+    "Interface prête ! Le système sécurisé de connexion sera bientôt activé.";
+});
+
+</script>
+
+  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyCVuy9Ja0UuAh0DBg5np5_bcE-hEBP0PDY",
+    authDomain: "ayiti-connect-2b84d.firebaseapp.com",
+    projectId: "ayiti-connect-2b84d",
+    storageBucket: "ayiti-connect-2b84d.firebasestorage.app",
+    messagingSenderId: "692247432427",
+    appId: "1:692247432427:web:4f7d0aef384455056682ae",
+    measurementId: "G-5WKJS14G40"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+  </script>
+</body>
+</html>
+
+</header>
+
+
+<nav class="navigation">
+  <a href="#accueil">Accueil</a>
+  <a href="#services">Services</a>
+  <a href="#demande">Demande</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px 8px;
+  background: white;
+}
+.navigation a {
+  color: #073b70;
+  text-decoration: none;
+  font-weight: bold;
+}    
